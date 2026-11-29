@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eat your way from tiny human to king of a giant block city.">
+<title>Eat to Grow • fun.fun</title>
+<link rel="stylesheet" href="eat-to-grow.css">
+<script src="eat-to-grow.js" defer></script>
+</head>
+<body>
+<header><a href="index.html">fun.fun <b>✳</b></a><strong>EAT TO GROW</strong><span>500 × 500 CITY</span></header>
+<main>
+  <section class="arena" aria-label="Game arena">
+    <canvas id="city" aria-label="Block city"></canvas>
+    <div class="meters"><div><small>BODY MASS</small><b id="mass">5</b></div><div><small>NEXT BITE</small><b id="bite">Crumbs</b></div></div>
+    <div id="notice" role="status"></div>
+    <div id="hold" hidden><span id="holdText"></span><progress id="holdBar" max="20"></progress></div>
+    <div class="controls"><span><kbd>WASD</kbd> Move</span><button id="attack" type="button"><kbd>SPACE</kbd> Hit</button></div>
+    <div class="overlay" id="overlay">
+      <section class="start">
+        <div class="mark" aria-hidden="true">◆</div>
+        <h1>Eat to <em>Grow</em></h1>
+        <p>Start tiny. Bite through the city. Take down the Brick Titan.</p>
+        <h2>Pick your name</h2>
+        <div id="names"></div>
+        <button type="button" class="shuffle" id="shuffle">Shuffle names</button>
+      </section>
+    </div>
+  </section>
+  <aside>
+    <section class="panel"><h2>Leaderboard</h2><p class="muted">30 contenders · 29 bots</p><ol id="rank"></ol><div id="myRank"></div></section>
+    <section class="panel titan"><h2>Brick Titan</h2><p id="bossInfo">Reach 160 mass to fight the boss at the center of the city.</p><progress id="bossHealth" max="300" value="300" aria-label="Boss health"></progress><button id="track" type="button" aria-pressed="false">Track Titan</button></section>
+    <section class="panel guide"><h2>How to grow</h2><p>Walk over crumbs and bricks to eat them. Bigger bodies can bite through more blocks at once.</p><p>Hit a bigger rival to knock a diamond loose. Eat it to grow. Taking a hit costs mass.</p><p>Stay on the same smaller rival for 20 seconds to eat them.</p></section>
+  </aside>
+</main>
+</body>
+</html>
